@@ -1,0 +1,45 @@
+{
+  "version": "1.0.0",
+  "last_updated": "2026-03-25T07:06:38.425194",
+  "voice_system": {
+    "version": "1.0.0",
+    "last_session": "2026-03-25T07:06:30.667808",
+    "total_interactions": 0
+  },
+  "mission": {
+    "id": null,
+    "phase": 0,
+    "subphase": 0,
+    "batch": 0,
+    "total_batches": 0,
+    "status": "NOT_STARTED"
+  },
+  "pipeline": {
+    "files_processed": 0,
+    "files_remaining": 0,
+    "insights_extracted": 0,
+    "heuristics_found": 0,
+    "chunks_created": 0,
+    "narratives_synthesized": 0
+  },
+  "agents": {
+    "active": [],
+    "last_consulted": null
+  },
+  "context": {
+    "last_10_actions": [
+      "[05:30] Sessão de voz iniciada",
+      "[05:30] Sessão de voz encerrada",
+      "[05:30] Sessão de voz iniciada",
+      "[05:49] Sessão de voz iniciada",
+      "[05:56] Sessão de voz iniciada",
+      "[06:16] Sessão de voz iniciada",
+      "[06:32] Sessão de voz iniciada",
+      "[07:00] Sessão de voz iniciada",
+      "[07:02] Sessão de voz iniciada",
+      "[07:06] Sessão de voz iniciada"
+    ],
+    "pending_questions": [],
+    "session_start": "2026-03-25T07:06:30.667830"
+  }
+}
